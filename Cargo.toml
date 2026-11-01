@@ -12,7 +12,7 @@ version = "3.63.0"
 [workspace.dependencies]
 console_error_panic_hook = "0.1.7"
 console_log = "1.0.0"
-dioxus = "0.7.0"
+dioxus = { git = "https://github.com/DioxusLabs/dioxus", rev = "430cfb563f1b70602ef387f0c80f171d84527b41" }
 leptos = "0.8.0"
 log = "0.4.22"
 yew = "0.23.0"
